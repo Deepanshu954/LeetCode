@@ -4,7 +4,7 @@ class Solution {
         int max2 = 0;
 
         for(int num : nums) {
-            num = Math.abs(num);
+            if(num < 0) num *= -1;
 
             if(max1 < num) {
                 max2 = max1;
