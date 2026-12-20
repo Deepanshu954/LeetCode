@@ -1,22 +1,29 @@
-# 242. Valid Anagram
+<h2><a href="https://leetcode.com/problems/valid-anagram">242. Valid Anagram</a></h2><h3>Easy</h3><hr><p>Given two strings <code>s</code> and <code>t</code>, return <code>true</code> if <code>t</code> is an <span data-keyword="anagram">anagram</span> of <code>s</code>, and <code>false</code> otherwise.</p>
 
-Given two strings `s` and `t`, return `true` if `t` is an anagram of `s`, and `false` otherwise.
+<p>&nbsp;</p>
+<p><strong class="example">Example 1:</strong></p>
 
-**Example 1:**
+<div class="example-block">
+<p><strong>Input:</strong> <span class="example-io">s = &quot;anagram&quot;, t = &quot;nagaram&quot;</span></p>
 
-**Input:** s = "anagram", t = "nagaram"
+<p><strong>Output:</strong> <span class="example-io">true</span></p>
+</div>
 
-**Output:** true
+<p><strong class="example">Example 2:</strong></p>
 
-**Example 2:**
+<div class="example-block">
+<p><strong>Input:</strong> <span class="example-io">s = &quot;rat&quot;, t = &quot;car&quot;</span></p>
 
-**Input:** s = "rat", t = "car"
+<p><strong>Output:</strong> <span class="example-io">false</span></p>
+</div>
 
-**Output:** false
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-**Constraints:**
+<ul>
+	<li><code>1 &lt;= s.length, t.length &lt;= 5 * 10<sup>4</sup></code></li>
+	<li><code>s</code> and <code>t</code> consist of lowercase English letters.</li>
+</ul>
 
-* `1 <= s.length, t.length <= 5 * 104`
-* `s` and `t` consist of lowercase English letters.
-
-**Follow up:** What if the inputs contain Unicode characters? How would you adapt your solution to such a case?
+<p>&nbsp;</p>
+<p><strong>Follow up:</strong> What if the inputs contain Unicode characters? How would you adapt your solution to such a case?</p>
