@@ -4,9 +4,9 @@ class Solution {
         int res = 0;
 
         for(int i = 0; i < n; i++) {
-            int ch = (s.charAt(i) - 'a') + 1; 
+            int num = s.charAt(i) - 'a';
 
-            res += ((i+1) * (27 - ch)) ;
+            res += ((i+1) * (26 - num));
         }
 
         return res;
