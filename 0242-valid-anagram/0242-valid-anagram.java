@@ -1,19 +1,19 @@
 class Solution {
     public boolean isAnagram(String s, String t) {
-        int n = s.length();
-        if(s.length() != t.length()) return false;
+        int[] st = new int[26];
 
-        int[] dict = new int[26];
+        for(char c : s.toCharArray()){
+            st[c - 'a']++;
+        }
+        int[] ts = new int[26];
 
-        for(int i = 0; i < n; i++) {
-            dict[s.charAt(i) - 'a']++;
-            dict[t.charAt(i) - 'a']--;
+        for(char c : t.toCharArray()){
+            ts[c - 'a']++;
         }
 
-        for(int i = 0; i < 26; i++) {
-            if(dict[i] != 0) return false;
+        for(int i = 0; i < 26; i++){
+            if(st[i] != ts[i]) return false;
         }
-
         return true;
     }
 }
