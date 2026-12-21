@@ -1,33 +1,43 @@
-# 49. Group Anagrams
+<h2><a href="https://leetcode.com/problems/group-anagrams">49. Group Anagrams</a></h2><h3>Medium</h3><hr><p>Given an array of strings <code>strs</code>, group the <span data-keyword="anagram">anagrams</span> together. You can return the answer in <strong>any order</strong>.</p>
 
-Given an array of strings `strs`, group the anagrams together. You can return the answer in **any order**.
+<p>&nbsp;</p>
+<p><strong class="example">Example 1:</strong></p>
 
-**Example 1:**
+<div class="example-block">
+<p><strong>Input:</strong> <span class="example-io">strs = [&quot;eat&quot;,&quot;tea&quot;,&quot;tan&quot;,&quot;ate&quot;,&quot;nat&quot;,&quot;bat&quot;]</span></p>
 
-**Input:** strs = ["eat","tea","tan","ate","nat","bat"]
+<p><strong>Output:</strong> <span class="example-io">[[&quot;bat&quot;],[&quot;nat&quot;,&quot;tan&quot;],[&quot;ate&quot;,&quot;eat&quot;,&quot;tea&quot;]]</span></p>
 
-**Output:** [["bat"],["nat","tan"],["ate","eat","tea"]]
+<p><strong>Explanation:</strong></p>
 
-**Explanation:**
+<ul>
+	<li>There is no string in strs that can be rearranged to form <code>&quot;bat&quot;</code>.</li>
+	<li>The strings <code>&quot;nat&quot;</code> and <code>&quot;tan&quot;</code> are anagrams as they can be rearranged to form each other.</li>
+	<li>The strings <code>&quot;ate&quot;</code>, <code>&quot;eat&quot;</code>, and <code>&quot;tea&quot;</code> are anagrams as they can be rearranged to form each other.</li>
+</ul>
+</div>
 
-* There is no string in strs that can be rearranged to form `"bat"`.
-* The strings `"nat"` and `"tan"` are anagrams as they can be rearranged to form each other.
-* The strings `"ate"`, `"eat"`, and `"tea"` are anagrams as they can be rearranged to form each other.
+<p><strong class="example">Example 2:</strong></p>
 
-**Example 2:**
+<div class="example-block">
+<p><strong>Input:</strong> <span class="example-io">strs = [&quot;&quot;]</span></p>
 
-**Input:** strs = [""]
+<p><strong>Output:</strong> <span class="example-io">[[&quot;&quot;]]</span></p>
+</div>
 
-**Output:** [[""]]
+<p><strong class="example">Example 3:</strong></p>
 
-**Example 3:**
+<div class="example-block">
+<p><strong>Input:</strong> <span class="example-io">strs = [&quot;a&quot;]</span></p>
 
-**Input:** strs = ["a"]
+<p><strong>Output:</strong> <span class="example-io">[[&quot;a&quot;]]</span></p>
+</div>
 
-**Output:** [["a"]]
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-**Constraints:**
-
-* `1 <= strs.length <= 104`
-* `0 <= strs[i].length <= 100`
-* `strs[i]` consists of lowercase English letters.
+<ul>
+	<li><code>1 &lt;= strs.length &lt;= 10<sup>4</sup></code></li>
+	<li><code>0 &lt;= strs[i].length &lt;= 100</code></li>
+	<li><code>strs[i]</code> consists of lowercase English letters.</li>
+</ul>
