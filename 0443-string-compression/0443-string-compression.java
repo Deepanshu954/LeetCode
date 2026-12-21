@@ -1,28 +1,30 @@
 class Solution {
     public int compress(char[] chars) {
-        int index = 0, i = 0, n = chars.length;
+        // char + " " + (right - left + 1)
 
-        while (i < n) {
-            char current_char = chars[i];
-            int count = 0;
+        StringBuilder sb = new StringBuilder();
 
-            while (i < n && chars[i] == current_char) {
-                i++;
-                count++;
+        int left = 0;
+        for(int right = 0; right < chars.length; right++) {
+            if(chars[left] != chars[right]) {
+                sb.append(chars[left]);
+                int cnt = right - left;
+                if(cnt > 1) sb.append(cnt);
+
+                left = right;
             }
 
-            chars[index] = current_char;
-            index++;
-
-            if (count > 1) {
-                String count_str = Integer.toString(count);
-                for (char c : count_str.toCharArray()) {
-                    chars[index] = c;
-                    index++;
-                }
+            if(right == (chars.length - 1)) {
+                sb.append(chars[left]);
+                int cnt = right - left + 1;
+                if(cnt > 1) sb.append(right - left + 1);
             }
         }
 
-        return index;
+        for(int i = 0; i < sb.length(); i++) {
+            chars[i] = sb.charAt(i);
+        }
+
+        return sb.length();
     }
 }
