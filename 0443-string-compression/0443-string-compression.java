@@ -15,8 +15,13 @@ class Solution {
 
             if(len == 1) continue;
             
-            for(char dig : String.valueOf(len).toCharArray()) {
-                chars[writeIdx++] = dig;
+            // for(char dig : String.valueOf(len).toCharArray()) {
+            //     chars[writeIdx++] = dig;
+            // }
+
+            String str = Integer.toString(len);
+            for(char s : str.toCharArray()) {
+                chars[writeIdx++] = s;
             }
         }
 
