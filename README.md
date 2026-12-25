@@ -84,6 +84,7 @@ This repository contains my solutions to LeetCode problems. The history is fully
 | 0081 | [Search In Rotated Sorted Array Ii](./0081-search-in-rotated-sorted-array-ii/README.md) | [Java](./0081-search-in-rotated-sorted-array-ii/0081-search-in-rotated-sorted-array-ii.java) |
 | 0083 | [Remove Duplicates From Sorted List](./0083-remove-duplicates-from-sorted-list/README.md) | [Java](./0083-remove-duplicates-from-sorted-list/0083-remove-duplicates-from-sorted-list.java) |
 | 0084 | [Largest Rectangle In Histogram](./0084-largest-rectangle-in-histogram/README.md) | [Java](./0084-largest-rectangle-in-histogram/0084-largest-rectangle-in-histogram.java) |
+| 0085 | [Maximal Rectangle](./0085-maximal-rectangle/README.md) | [C++](./0085-maximal-rectangle/0085-maximal-rectangle.cpp) |
 | 0088 | [Merge Sorted Array](./0088-merge-sorted-array/README.md) | [Java](./0088-merge-sorted-array/0088-merge-sorted-array.java) |
 | 0090 | [Subsets Ii](./0090-subsets-ii/README.md) | [Java](./0090-subsets-ii/0090-subsets-ii.java) |
 | 0092 | [Reverse Linked List Ii](./0092-reverse-linked-list-ii/README.md) | [Java](./0092-reverse-linked-list-ii/0092-reverse-linked-list-ii.java) |
@@ -194,24 +195,71 @@ This repository contains my solutions to LeetCode problems. The history is fully
 | 0387 | [First Unique Character In A String](./0387-first-unique-character-in-a-string/README.md) | [Java](./0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.java) |
 | 0392 | [Is Subsequence](./0392-is-subsequence/README.md) | [Java](./0392-is-subsequence/0392-is-subsequence.java) |
 | 0396 | [Rotate Function](./0396-rotate-function/README.md) | [Java](./0396-rotate-function/0396-rotate-function.java) |
+| 0400 | [Nth Digit](./0400-nth-digit/README.md) | [C++](./0400-nth-digit/0400-nth-digit.cpp) |
+| 0401 | [Binary Watch](./0401-binary-watch/README.md) | [C++](./0401-binary-watch/0401-binary-watch.cpp) |
+| 0402 | [Remove K Digits](./0402-remove-k-digits/README.md) | [C++](./0402-remove-k-digits/0402-remove-k-digits.cpp) |
+| 0403 | [Frog Jump](./0403-frog-jump/README.md) | [C++](./0403-frog-jump/0403-frog-jump.cpp) |
 | 0404 | [Sum Of Left Leaves](./0404-sum-of-left-leaves/README.md) | [Java](./0404-sum-of-left-leaves/0404-sum-of-left-leaves.java) |
+| 0405 | [Convert a Number to Hexadecimal](./0405-convert-a-number-to-hexadecimal/README.md) | [C++](./0405-convert-a-number-to-hexadecimal/0405-convert-a-number-to-hexadecimal.cpp) |
+| 0406 | [Queue Reconstruction by Height](./0406-queue-reconstruction-by-height/README.md) | [C++](./0406-queue-reconstruction-by-height/0406-queue-reconstruction-by-height.cpp) |
+| 0407 | [Trapping Rain Water II](./0407-trapping-rain-water-ii/README.md) | [C++](./0407-trapping-rain-water-ii/0407-trapping-rain-water-ii.cpp) |
+| 0409 | [Longest Palindrome](./0409-longest-palindrome/README.md) | [C++](./0409-longest-palindrome/0409-longest-palindrome.cpp) |
 | 0412 | [Fizz Buzz](./0412-fizz-buzz/README.md) | [Java](./0412-fizz-buzz/0412-fizz-buzz.java) |
+| 0413 | [Arithmetic Slices](./0413-arithmetic-slices/README.md) | [C++](./0413-arithmetic-slices/0413-arithmetic-slices.cpp) |
+| 0414 | [Third Maximum Number](./0414-third-maximum-number/README.md) | [C++](./0414-third-maximum-number/0414-third-maximum-number.cpp) |
 | 0415 | [Add Strings](./0415-add-strings/README.md) | [Java](./0415-add-strings/0415-add-strings.java) |
 | 0416 | [Partition Equal Subset Sum](./0416-partition-equal-subset-sum/README.md) | [Java](./0416-partition-equal-subset-sum/0416-partition-equal-subset-sum.java) |
 | 0417 | [Pacific Atlantic Water Flow](./0417-pacific-atlantic-water-flow/README.md) | [Java](./0417-pacific-atlantic-water-flow/0417-pacific-atlantic-water-flow.java) |
+| 0419 | [Battleships in a Board](./0419-battleships-in-a-board/README.md) | [C++](./0419-battleships-in-a-board/0419-battleships-in-a-board.cpp) |
+| 0420 | [Strong Password Checker](./0420-strong-password-checker/README.md) | [C++](./0420-strong-password-checker/0420-strong-password-checker.cpp) |
+| 0421 | [Maximum XOR of Two Numbers in an Array](./0421-maximum-xor-of-two-numbers-in-an-array/README.md) | [C++](./0421-maximum-xor-of-two-numbers-in-an-array/0421-maximum-xor-of-two-numbers-in-an-array.cpp) |
+| 0423 | [Reconstruct Original Digits from English](./0423-reconstruct-original-digits-from-english/README.md) | [C++](./0423-reconstruct-original-digits-from-english/0423-reconstruct-original-digits-from-english.cpp) |
 | 0424 | [Longest Repeating Character Replacement](./0424-longest-repeating-character-replacement/README.md) | [Java](./0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.java) |
+| 0427 | [Construct Quad Tree](./0427-construct-quad-tree/README.md) | [C++](./0427-construct-quad-tree/0427-construct-quad-tree.cpp) |
+| 0429 | [N-ary Tree Level Order Traversal](./0429-n-ary-tree-level-order-traversal/README.md) | [C++](./0429-n-ary-tree-level-order-traversal/0429-n-ary-tree-level-order-traversal.cpp) |
+| 0432 | [All O`one Data Structure](./0432-all-oone-data-structure/README.md) | [C++](./0432-all-oone-data-structure/0432-all-oone-data-structure.cpp) |
 | 0433 | [Minimum Genetic Mutation](./0433-minimum-genetic-mutation/README.md) | [Java](./0433-minimum-genetic-mutation/0433-minimum-genetic-mutation.java) |
+| 0434 | [Number of Segments in a String](./0434-number-of-segments-in-a-string/README.md) | [C++](./0434-number-of-segments-in-a-string/0434-number-of-segments-in-a-string.cpp) |
 | 0435 | [Non Overlapping Intervals](./0435-non-overlapping-intervals/README.md) | [Java](./0435-non-overlapping-intervals/0435-non-overlapping-intervals.java) |
+| 0436 | [Find Right Interval](./0436-find-right-interval/README.md) | [C++](./0436-find-right-interval/0436-find-right-interval.cpp) |
 | 0437 | [Path Sum Iii](./0437-path-sum-iii/README.md) | [Java](./0437-path-sum-iii/0437-path-sum-iii.java) |
 | 0438 | [Find All Anagrams In A String](./0438-find-all-anagrams-in-a-string/README.md) | [Java](./0438-find-all-anagrams-in-a-string/0438-find-all-anagrams-in-a-string.java) |
+| 0440 | [K-th Smallest in Lexicographical Order](./0440-k-th-smallest-in-lexicographical-order/README.md) | [C++](./0440-k-th-smallest-in-lexicographical-order/0440-k-th-smallest-in-lexicographical-order.cpp) |
 | 0441 | [Arranging Coins](./0441-arranging-coins/README.md) | [Java](./0441-arranging-coins/0441-arranging-coins.java) |
 | 0442 | [Find All Duplicates In An Array](./0442-find-all-duplicates-in-an-array/README.md) | [Java](./0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.java) |
 | 0443 | [String Compression](./0443-string-compression/README.md) | [Java](./0443-string-compression/0443-string-compression.java) |
+| 0445 | [Add Two Numbers II](./0445-add-two-numbers-ii/README.md) | [C++](./0445-add-two-numbers-ii/0445-add-two-numbers-ii.cpp) |
+| 0446 | [Arithmetic Slices II - Subsequence](./0446-arithmetic-slices-ii-subsequence/README.md) | [C++](./0446-arithmetic-slices-ii-subsequence/0446-arithmetic-slices-ii-subsequence.cpp) |
+| 0447 | [Number of Boomerangs](./0447-number-of-boomerangs/README.md) | [C++](./0447-number-of-boomerangs/0447-number-of-boomerangs.cpp) |
 | 0448 | [Find All Numbers Disappeared In An Array](./0448-find-all-numbers-disappeared-in-an-array/README.md) | [Java](./0448-find-all-numbers-disappeared-in-an-array/0448-find-all-numbers-disappeared-in-an-array.java) |
 | 0449 | [Serialize And Deserialize Bst](./0449-serialize-and-deserialize-bst/README.md) | [Java](./0449-serialize-and-deserialize-bst/0449-serialize-and-deserialize-bst.java) |
+| 0450 | [Delete Node in a BST](./0450-delete-node-in-a-bst/README.md) | [C++](./0450-delete-node-in-a-bst/0450-delete-node-in-a-bst.cpp) |
 | 0451 | [Sort Characters By Frequency](./0451-sort-characters-by-frequency/README.md) | [Java](./0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.java) |
 | 0452 | [Minimum Number Of Arrows To Burst Balloons](./0452-minimum-number-of-arrows-to-burst-balloons/README.md) | [Java](./0452-minimum-number-of-arrows-to-burst-balloons/0452-minimum-number-of-arrows-to-burst-balloons.java) |
+| 0454 | [4Sum II](./0454-4sum-ii/README.md) | [C++](./0454-4sum-ii/0454-4sum-ii.cpp) |
 | 0455 | [Assign Cookies](./0455-assign-cookies/README.md) | [Java](./0455-assign-cookies/0455-assign-cookies.java) |
+| 0456 | [132 Pattern](./0456-132-pattern/README.md) | [C++](./0456-132-pattern/0456-132-pattern.cpp) |
+| 0457 | [Circular Array Loop](./0457-circular-array-loop/README.md) | [C++](./0457-circular-array-loop/0457-circular-array-loop.cpp) |
+| 0458 | [Poor Pigs](./0458-poor-pigs/README.md) | [C++](./0458-poor-pigs/0458-poor-pigs.cpp) |
+| 0459 | [Repeated Substring Pattern](./0459-repeated-substring-pattern/README.md) | [C++](./0459-repeated-substring-pattern/0459-repeated-substring-pattern.cpp) |
+| 0460 | [LFU Cache](./0460-lfu-cache/README.md) | [C++](./0460-lfu-cache/0460-lfu-cache.cpp) |
+| 0461 | [Hamming Distance](./0461-hamming-distance/README.md) | [C++](./0461-hamming-distance/0461-hamming-distance.cpp) |
+| 0463 | [Island Perimeter](./0463-island-perimeter/README.md) | [C++](./0463-island-perimeter/0463-island-perimeter.cpp) |
+| 0464 | [Can I Win](./0464-can-i-win/README.md) | [C++](./0464-can-i-win/0464-can-i-win.cpp) |
+| 0466 | [Count The Repetitions](./0466-count-the-repetitions/README.md) | [C++](./0466-count-the-repetitions/0466-count-the-repetitions.cpp) |
+| 0467 | [Unique Substrings in Wraparound String](./0467-unique-substrings-in-wraparound-string/README.md) | [C++](./0467-unique-substrings-in-wraparound-string/0467-unique-substrings-in-wraparound-string.cpp) |
+| 0468 | [Validate IP Address](./0468-validate-ip-address/README.md) | [C++](./0468-validate-ip-address/0468-validate-ip-address.cpp) |
+| 0470 | [Implement Rand10() Using Rand7()](./0470-implement-rand10-using-rand7/README.md) | [C++](./0470-implement-rand10-using-rand7/0470-implement-rand10-using-rand7.cpp) |
+| 0472 | [Concatenated Words](./0472-concatenated-words/README.md) | [C++](./0472-concatenated-words/0472-concatenated-words.cpp) |
+| 0473 | [Matchsticks to Square](./0473-matchsticks-to-square/README.md) | [C++](./0473-matchsticks-to-square/0473-matchsticks-to-square.cpp) |
+| 0474 | [Ones and Zeroes](./0474-ones-and-zeroes/README.md) | [C++](./0474-ones-and-zeroes/0474-ones-and-zeroes.cpp) |
+| 0476 | [Number Complement](./0476-number-complement/README.md) | [C++](./0476-number-complement/0476-number-complement.cpp) |
+| 0477 | [Total Hamming Distance](./0477-total-hamming-distance/README.md) | [C++](./0477-total-hamming-distance/0477-total-hamming-distance.cpp) |
+| 0478 | [Generate Random Point in a Circle](./0478-generate-random-point-in-a-circle/README.md) | [C++](./0478-generate-random-point-in-a-circle/0478-generate-random-point-in-a-circle.cpp) |
+| 0479 | [Largest Palindrome Product](./0479-largest-palindrome-product/README.md) | [C++](./0479-largest-palindrome-product/0479-largest-palindrome-product.cpp) |
+| 0480 | [Sliding Window Median](./0480-sliding-window-median/README.md) | [C++](./0480-sliding-window-median/0480-sliding-window-median.cpp) |
+| 0481 | [Magical String](./0481-magical-string/README.md) | [C++](./0481-magical-string/0481-magical-string.cpp) |
+| 0482 | [License Key Formatting](./0482-license-key-formatting/README.md) | [C++](./0482-license-key-formatting/0482-license-key-formatting.cpp) |
 | 0485 | [Max Consecutive Ones](./0485-max-consecutive-ones/README.md) | [Java](./0485-max-consecutive-ones/0485-max-consecutive-ones.java) |
 | 0493 | [Reverse Pairs](./0493-reverse-pairs/README.md) | [Java](./0493-reverse-pairs/0493-reverse-pairs.java) |
 | 0494 | [Target Sum](./0494-target-sum/README.md) | [Java](./0494-target-sum/0494-target-sum.java) |
@@ -221,20 +269,59 @@ This repository contains my solutions to LeetCode problems. The history is fully
 | 0506 | [Relative Ranks](./0506-relative-ranks/README.md) | [Java](./0506-relative-ranks/0506-relative-ranks.java) |
 | 0507 | [Perfect Number](./0507-perfect-number/README.md) | [Java](./0507-perfect-number/0507-perfect-number.java) |
 | 0509 | [Fibonacci Number](./0509-fibonacci-number/README.md) | [Java](./0509-fibonacci-number/0509-fibonacci-number.java) |
+| 0513 | [Find Bottom Left Tree Value](./0513-find-bottom-left-tree-value/README.md) | [C++](./0513-find-bottom-left-tree-value/0513-find-bottom-left-tree-value.cpp) |
+| 0514 | [Freedom Trail](./0514-freedom-trail/README.md) | [C++](./0514-freedom-trail/0514-freedom-trail.cpp) |
+| 0515 | [Find Largest Value in Each Tree Row](./0515-find-largest-value-in-each-tree-row/README.md) | [C++](./0515-find-largest-value-in-each-tree-row/0515-find-largest-value-in-each-tree-row.cpp) |
 | 0516 | [Longest Palindromic Subsequence](./0516-longest-palindromic-subsequence/README.md) | [Java](./0516-longest-palindromic-subsequence/0516-longest-palindromic-subsequence.java) |
+| 0517 | [Super Washing Machines](./0517-super-washing-machines/README.md) | [C++](./0517-super-washing-machines/0517-super-washing-machines.cpp) |
 | 0518 | [Coin Change Ii](./0518-coin-change-ii/README.md) | [Java](./0518-coin-change-ii/0518-coin-change-ii.java) |
+| 0519 | [Random Flip Matrix](./0519-random-flip-matrix/README.md) | [C++](./0519-random-flip-matrix/0519-random-flip-matrix.cpp) |
 | 0520 | [Detect Capital](./0520-detect-capital/README.md) | [Java](./0520-detect-capital/0520-detect-capital.java) |
+| 0521 | [Longest Uncommon Subsequence I](./0521-longest-uncommon-subsequence-i/README.md) | [C++](./0521-longest-uncommon-subsequence-i/0521-longest-uncommon-subsequence-i.cpp) |
+| 0522 | [Longest Uncommon Subsequence II](./0522-longest-uncommon-subsequence-ii/README.md) | [C++](./0522-longest-uncommon-subsequence-ii/0522-longest-uncommon-subsequence-ii.cpp) |
+| 0523 | [Continuous Subarray Sum](./0523-continuous-subarray-sum/README.md) | [C++](./0523-continuous-subarray-sum/0523-continuous-subarray-sum.cpp) |
+| 0524 | [Longest Word in Dictionary through Deleting](./0524-longest-word-in-dictionary-through-deleting/README.md) | [C++](./0524-longest-word-in-dictionary-through-deleting/0524-longest-word-in-dictionary-through-deleting.cpp) |
 | 0525 | [Contiguous Array](./0525-contiguous-array/README.md) | [Java](./0525-contiguous-array/0525-contiguous-array.java) |
+| 0526 | [Beautiful Arrangement](./0526-beautiful-arrangement/README.md) | [C++](./0526-beautiful-arrangement/0526-beautiful-arrangement.cpp) |
+| 0528 | [Random Pick with Weight](./0528-random-pick-with-weight/README.md) | [C++](./0528-random-pick-with-weight/0528-random-pick-with-weight.cpp) |
+| 0529 | [Minesweeper](./0529-minesweeper/README.md) | [C++](./0529-minesweeper/0529-minesweeper.cpp) |
 | 0530 | [Minimum Absolute Difference In Bst](./0530-minimum-absolute-difference-in-bst/README.md) | [Java](./0530-minimum-absolute-difference-in-bst/0530-minimum-absolute-difference-in-bst.java) |
+| 0532 | [K-diff Pairs in an Array](./0532-k-diff-pairs-in-an-array/README.md) | [C++](./0532-k-diff-pairs-in-an-array/0532-k-diff-pairs-in-an-array.cpp) |
+| 0535 | [Encode and Decode TinyURL](./0535-encode-and-decode-tinyurl/README.md) | [C++](./0535-encode-and-decode-tinyurl/0535-encode-and-decode-tinyurl.cpp) |
+| 0537 | [Complex Number Multiplication](./0537-complex-number-multiplication/README.md) | [C++](./0537-complex-number-multiplication/0537-complex-number-multiplication.cpp) |
+| 0538 | [Convert BST to Greater Tree](./0538-convert-bst-to-greater-tree/README.md) | [C++](./0538-convert-bst-to-greater-tree/0538-convert-bst-to-greater-tree.cpp) |
+| 0539 | [Minimum Time Difference](./0539-minimum-time-difference/README.md) | [C++](./0539-minimum-time-difference/0539-minimum-time-difference.cpp) |
 | 0540 | [Single Element In A Sorted Array](./0540-single-element-in-a-sorted-array/README.md) | [Java](./0540-single-element-in-a-sorted-array/0540-single-element-in-a-sorted-array.java) |
+| 0541 | [Reverse String II](./0541-reverse-string-ii/README.md) | [C++](./0541-reverse-string-ii/0541-reverse-string-ii.cpp) |
 | 0542 | [01 Matrix](./0542-01-matrix/README.md) | [Java](./0542-01-matrix/0542-01-matrix.java) |
 | 0543 | [Diameter Of Binary Tree](./0543-diameter-of-binary-tree/README.md) | [Java](./0543-diameter-of-binary-tree/0543-diameter-of-binary-tree.java) |
 | 0547 | [Number Of Provinces](./0547-number-of-provinces/README.md) | [Java](./0547-number-of-provinces/0547-number-of-provinces.java) |
+| 0551 | [Student Attendance Record I](./0551-student-attendance-record-i/README.md) | [C++](./0551-student-attendance-record-i/0551-student-attendance-record-i.cpp) |
+| 0552 | [Student Attendance Record II](./0552-student-attendance-record-ii/README.md) | [C++](./0552-student-attendance-record-ii/0552-student-attendance-record-ii.cpp) |
+| 0553 | [Optimal Division](./0553-optimal-division/README.md) | [C++](./0553-optimal-division/0553-optimal-division.cpp) |
+| 0554 | [Brick Wall](./0554-brick-wall/README.md) | [C++](./0554-brick-wall/0554-brick-wall.cpp) |
 | 0557 | [Reverse Words In A String Iii](./0557-reverse-words-in-a-string-iii/README.md) | [Java](./0557-reverse-words-in-a-string-iii/0557-reverse-words-in-a-string-iii.java) |
 | 0560 | [Subarray Sum Equals K](./0560-subarray-sum-equals-k/README.md) | [Java](./0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.java) |
+| 0561 | [Array Partition](./0561-array-partition/README.md) | [C++](./0561-array-partition/0561-array-partition.cpp) |
+| 0563 | [Binary Tree Tilt](./0563-binary-tree-tilt/README.md) | [C++](./0563-binary-tree-tilt/0563-binary-tree-tilt.cpp) |
+| 0564 | [Find the Closest Palindrome](./0564-find-the-closest-palindrome/README.md) | [C++](./0564-find-the-closest-palindrome/0564-find-the-closest-palindrome.cpp) |
+| 0565 | [Array Nesting](./0565-array-nesting/README.md) | [C++](./0565-array-nesting/0565-array-nesting.cpp) |
 | 0567 | [Permutation In String](./0567-permutation-in-string/README.md) | [Java](./0567-permutation-in-string/0567-permutation-in-string.java) |
+| 0572 | [Subtree of Another Tree](./0572-subtree-of-another-tree/README.md) | [C++](./0572-subtree-of-another-tree/0572-subtree-of-another-tree.cpp) |
+| 0575 | [Distribute Candies](./0575-distribute-candies/README.md) | [C++](./0575-distribute-candies/0575-distribute-candies.cpp) |
+| 0576 | [Out of Boundary Paths](./0576-out-of-boundary-paths/README.md) | [C++](./0576-out-of-boundary-paths/0576-out-of-boundary-paths.cpp) |
 | 0583 | [Delete Operation For Two Strings](./0583-delete-operation-for-two-strings/README.md) | [Java](./0583-delete-operation-for-two-strings/0583-delete-operation-for-two-strings.java) |
+| 0585 | [Investments in 2016](./0585-investments-in-2016/README.md) | [SQL](./0585-investments-in-2016/0585-investments-in-2016.sql) |
+| 0586 | [Customer Placing the Largest Number of Orders](./0586-customer-placing-the-largest-number-of-orders/README.md) | [SQL](./0586-customer-placing-the-largest-number-of-orders/0586-customer-placing-the-largest-number-of-orders.sql) |
+| 0587 | [Erect the Fence](./0587-erect-the-fence/README.md) | [C++](./0587-erect-the-fence/0587-erect-the-fence.cpp) |
+| 0589 | [N-ary Tree Preorder Traversal](./0589-n-ary-tree-preorder-traversal/README.md) | [C++](./0589-n-ary-tree-preorder-traversal/0589-n-ary-tree-preorder-traversal.cpp) |
+| 0590 | [N-ary Tree Postorder Traversal](./0590-n-ary-tree-postorder-traversal/README.md) | [C++](./0590-n-ary-tree-postorder-traversal/0590-n-ary-tree-postorder-traversal.cpp) |
+| 0591 | [Tag Validator](./0591-tag-validator/README.md) | [C++](./0591-tag-validator/0591-tag-validator.cpp) |
+| 0592 | [Fraction Addition and Subtraction](./0592-fraction-addition-and-subtraction/README.md) | [C++](./0592-fraction-addition-and-subtraction/0592-fraction-addition-and-subtraction.cpp) |
+| 0593 | [Valid Square](./0593-valid-square/README.md) | [C++](./0593-valid-square/0593-valid-square.cpp) |
 | 0594 | [Longest Harmonious Subsequence](./0594-longest-harmonious-subsequence/README.md) | [Java](./0594-longest-harmonious-subsequence/0594-longest-harmonious-subsequence.java) |
+| 0598 | [Range Addition II](./0598-range-addition-ii/README.md) | [C++](./0598-range-addition-ii/0598-range-addition-ii.cpp) |
+| 0599 | [Minimum Index Sum of Two Lists](./0599-minimum-index-sum-of-two-lists/README.md) | [C++](./0599-minimum-index-sum-of-two-lists/0599-minimum-index-sum-of-two-lists.cpp) |
 | 0601 | [Human Traffic Of Stadium](./0601-human-traffic-of-stadium/README.md) | [TXT](./0601-human-traffic-of-stadium/0601-human-traffic-of-stadium.txt) |
 | 0637 | [Average Of Levels In Binary Tree](./0637-average-of-levels-in-binary-tree/README.md) | [Java](./0637-average-of-levels-in-binary-tree/0637-average-of-levels-in-binary-tree.java) |
 | 0643 | [Maximum Average Subarray I](./0643-maximum-average-subarray-i/README.md) | [Java](./0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.java) |
@@ -265,7 +352,23 @@ This repository contains my solutions to LeetCode problems. The history is fully
 | 0799 | [Champagne Tower](./0799-champagne-tower/README.md) | [Java](./0799-champagne-tower/0799-champagne-tower.java) |
 | 0802 | [Find Eventual Safe States](./0802-find-eventual-safe-states/README.md) | [Java](./0802-find-eventual-safe-states/0802-find-eventual-safe-states.java) |
 | 0818 | [Race Car](./0818-race-car/README.md) | [Java](./0818-race-car/0818-race-car.java) |
+| 0827 | [Making A Large Island](./0827-making-a-large-island/README.md) | [C++](./0827-making-a-large-island/0827-making-a-large-island.cpp) |
+| 0828 | [Count Unique Characters of All Substrings of a Given String](./0828-count-unique-characters-of-all-substrings-of-a-given-string/README.md) | [C++](./0828-count-unique-characters-of-all-substrings-of-a-given-string/0828-count-unique-characters-of-all-substrings-of-a-given-string.cpp) |
+| 0829 | [Consecutive Numbers Sum](./0829-consecutive-numbers-sum/README.md) | [C++](./0829-consecutive-numbers-sum/0829-consecutive-numbers-sum.cpp) |
+| 0830 | [Positions of Large Groups](./0830-positions-of-large-groups/README.md) | [C++](./0830-positions-of-large-groups/0830-positions-of-large-groups.cpp) |
+| 0831 | [Masking Personal Information](./0831-masking-personal-information/README.md) | [C++](./0831-masking-personal-information/0831-masking-personal-information.cpp) |
+| 0832 | [Flipping an Image](./0832-flipping-an-image/README.md) | [C++](./0832-flipping-an-image/0832-flipping-an-image.cpp) |
+| 0834 | [Sum of Distances in Tree](./0834-sum-of-distances-in-tree/README.md) | [C++](./0834-sum-of-distances-in-tree/0834-sum-of-distances-in-tree.cpp) |
+| 0837 | [New 21 Game](./0837-new-21-game/README.md) | [C++](./0837-new-21-game/0837-new-21-game.cpp) |
+| 0838 | [Push Dominoes](./0838-push-dominoes/README.md) | [C++](./0838-push-dominoes/0838-push-dominoes.cpp) |
+| 0839 | [Similar String Groups](./0839-similar-string-groups/README.md) | [C++](./0839-similar-string-groups/0839-similar-string-groups.cpp) |
+| 0840 | [Magic Squares In Grid](./0840-magic-squares-in-grid/README.md) | [C++](./0840-magic-squares-in-grid/0840-magic-squares-in-grid.cpp) |
 | 0841 | [Keys And Rooms](./0841-keys-and-rooms/README.md) | [Java](./0841-keys-and-rooms/0841-keys-and-rooms.java) |
+| 0842 | [Split Array into Fibonacci Sequence](./0842-split-array-into-fibonacci-sequence/README.md) | [C++](./0842-split-array-into-fibonacci-sequence/0842-split-array-into-fibonacci-sequence.cpp) |
+| 0845 | [Longest Mountain in Array](./0845-longest-mountain-in-array/README.md) | [C++](./0845-longest-mountain-in-array/0845-longest-mountain-in-array.cpp) |
+| 0846 | [Hand of Straights](./0846-hand-of-straights/README.md) | [C++](./0846-hand-of-straights/0846-hand-of-straights.cpp) |
+| 0851 | [Loud and Rich](./0851-loud-and-rich/README.md) | [C++](./0851-loud-and-rich/0851-loud-and-rich.cpp) |
+| 0855 | [Exam Room](./0855-exam-room/README.md) | [C++](./0855-exam-room/0855-exam-room.cpp) |
 | 0856 | [Score Of Parentheses](./0856-score-of-parentheses/README.md) | [Java](./0856-score-of-parentheses/0856-score-of-parentheses.java) |
 | 0860 | [Lemonade Change](./0860-lemonade-change/README.md) | [Java](./0860-lemonade-change/0860-lemonade-change.java) |
 | 0862 | [Shortest Subarray With Sum At Least K](./0862-shortest-subarray-with-sum-at-least-k/README.md) | [C++](./0862-shortest-subarray-with-sum-at-least-k/0862-shortest-subarray-with-sum-at-least-k.cpp) |
@@ -274,6 +377,8 @@ This repository contains my solutions to LeetCode problems. The history is fully
 | 0875 | [Koko Eating Bananas](./0875-koko-eating-bananas/README.md) | [Java](./0875-koko-eating-bananas/0875-koko-eating-bananas.java) |
 | 0876 | [Middle Of The Linked List](./0876-middle-of-the-linked-list/README.md) | [Java](./0876-middle-of-the-linked-list/0876-middle-of-the-linked-list.java) |
 | 0886 | [Possible Bipartition](./0886-possible-bipartition/README.md) | [Java](./0886-possible-bipartition/0886-possible-bipartition.java) |
+| 0900 | [RLE Iterator](./0900-rle-iterator/README.md) | [C++](./0900-rle-iterator/0900-rle-iterator.cpp) |
+| 0901 | [Online Stock Span](./0901-online-stock-span/README.md) | [C++](./0901-online-stock-span/0901-online-stock-span.cpp) |
 | 0904 | [Fruit Into Baskets](./0904-fruit-into-baskets/README.md) | [Java](./0904-fruit-into-baskets/0904-fruit-into-baskets.java) |
 | 0912 | [Sort An Array](./0912-sort-an-array/README.md) | [Java](./0912-sort-an-array/0912-sort-an-array.java) |
 | 0921 | [Minimum Add To Make Parentheses Valid](./0921-minimum-add-to-make-parentheses-valid/README.md) | [Java](./0921-minimum-add-to-make-parentheses-valid/0921-minimum-add-to-make-parentheses-valid.java) |
