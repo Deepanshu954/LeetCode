@@ -1,96 +1,112 @@
-# 8. String to Integer (atoi)
+<h2><a href="https://leetcode.com/problems/string-to-integer-atoi">8. String to Integer (atoi)</a></h2><h3>Medium</h3><hr><p>Implement the <code>myAtoi(string s)</code> function, which converts a string to a 32-bit signed integer.</p>
 
-Implement the `myAtoi(string s)` function, which converts a string to a 32-bit signed integer.
+<p>The algorithm for <code>myAtoi(string s)</code> is as follows:</p>
 
-The algorithm for `myAtoi(string s)` is as follows:
+<ol>
+	<li><strong>Whitespace</strong>: Ignore any leading whitespace (<code>&quot; &quot;</code>).</li>
+	<li><strong>Signedness</strong>: Determine the sign by checking if the next character is <code>&#39;-&#39;</code> or <code>&#39;+&#39;</code>, assuming positivity if neither present.</li>
+	<li><strong>Conversion</strong>: Read the integer by skipping leading zeros until a non-digit character is encountered or the end of the string is reached. If no digits were read, then the result is 0.</li>
+	<li><strong>Rounding</strong>: If the integer is out of the 32-bit signed integer range <code>[-2<sup>31</sup>, 2<sup>31</sup> - 1]</code>, then round the integer to remain in the range. Specifically, integers less than <code>-2<sup>31</sup></code> should be rounded to <code>-2<sup>31</sup></code>, and integers greater than <code>2<sup>31</sup> - 1</code> should be rounded to <code>2<sup>31</sup> - 1</code>.</li>
+</ol>
 
-1. **Whitespace**: Ignore any leading whitespace (`" "`).
-2. **Signedness**: Determine the sign by checking if the next character is `'-'` or `'+'`, assuming positivity if neither present.
-3. **Conversion**: Read the integer by skipping leading zeros until a non-digit character is encountered or the end of the string is reached. If no digits were read, then the result is 0.
-4. **Rounding**: If the integer is out of the 32-bit signed integer range `[-231, 231 - 1]`, then round the integer to remain in the range. Specifically, integers less than `-231` should be rounded to `-231`, and integers greater than `231 - 1` should be rounded to `231 - 1`.
+<p>Return the integer as the final result.</p>
 
-Return the integer as the final result.
+<p><strong>Note:</strong>​​​​​​​ You must not use any built-in library function that converts a string to a number (for example, <code>atoi</code>, <code>stoi</code>, <code>Integer.parseInt</code>, <code>int()</code>, <code>parseInt</code>, <code>Number()</code>). Perform the conversion manually.</p>
 
-**Example 1:**
+<p>&nbsp;</p>
+<p><strong class="example">Example 1:</strong></p>
 
-**Input:** s = "42"
+<div class="example-block">
+<p><strong>Input:</strong> <span class="example-io">s = &quot;42&quot;</span></p>
 
-**Output:** 42
+<p><strong>Output:</strong> <span class="example-io">42</span></p>
 
-**Explanation:**
+<p><strong>Explanation:</strong></p>
 
-```
+<pre>
 The underlined characters are what is read in and the caret is the current reader position.
-Step 1: "42" (no characters read because there is no leading whitespace)
+Step 1: &quot;42&quot; (no characters read because there is no leading whitespace)
          ^
-Step 2: "42" (no characters read because there is neither a '-' nor '+')
+Step 2: &quot;42&quot; (no characters read because there is neither a &#39;-&#39; nor &#39;+&#39;)
          ^
-Step 3: "42" ("42" is read in)
+Step 3: &quot;<u>42</u>&quot; (&quot;42&quot; is read in)
            ^
-```
+</pre>
+</div>
 
-**Example 2:**
+<p><strong class="example">Example 2:</strong></p>
 
-**Input:** s = " -042"
+<div class="example-block">
+<p><strong>Input:</strong> <span class="example-io">s = &quot; -042&quot;</span></p>
 
-**Output:** -42
+<p><strong>Output:</strong> <span class="example-io">-42</span></p>
 
-**Explanation:**
+<p><strong>Explanation:</strong></p>
 
-```
-Step 1: "   -042" (leading whitespace is read and ignored)
+<pre>
+Step 1: &quot;<u>   </u>-042&quot; (leading whitespace is read and ignored)
             ^
-Step 2: "   -042" ('-' is read, so the result should be negative)
+Step 2: &quot;   <u>-</u>042&quot; (&#39;-&#39; is read, so the result should be negative)
              ^
-Step 3: "   -042" ("042" is read in, leading zeros ignored in the result)
+Step 3: &quot;   -<u>042</u>&quot; (&quot;042&quot; is read in, leading zeros ignored in the result)
                ^
-```
+</pre>
+</div>
 
-**Example 3:**
+<p><strong class="example">Example 3:</strong></p>
 
-**Input:** s = "1337c0d3"
+<div class="example-block">
+<p><strong>Input:</strong> <span class="example-io">s = &quot;1337c0d3&quot;</span></p>
 
-**Output:** 1337
+<p><strong>Output:</strong> <span class="example-io">1337</span></p>
 
-**Explanation:**
+<p><strong>Explanation:</strong></p>
 
-```
-Step 1: "1337c0d3" (no characters read because there is no leading whitespace)
+<pre>
+Step 1: &quot;1337c0d3&quot; (no characters read because there is no leading whitespace)
          ^
-Step 2: "1337c0d3" (no characters read because there is neither a '-' nor '+')
+Step 2: &quot;1337c0d3&quot; (no characters read because there is neither a &#39;-&#39; nor &#39;+&#39;)
          ^
-Step 3: "1337c0d3" ("1337" is read in; reading stops because the next character is a non-digit)
+Step 3: &quot;<u>1337</u>c0d3&quot; (&quot;1337&quot; is read in; reading stops because the next character is a non-digit)
              ^
-```
+</pre>
+</div>
 
-**Example 4:**
+<p><strong class="example">Example 4:</strong></p>
 
-**Input:** s = "0-1"
+<div class="example-block">
+<p><strong>Input:</strong> <span class="example-io">s = &quot;0-1&quot;</span></p>
 
-**Output:** 0
+<p><strong>Output:</strong> <span class="example-io">0</span></p>
 
-**Explanation:**
+<p><strong>Explanation:</strong></p>
 
-```
-Step 1: "0-1" (no characters read because there is no leading whitespace)
+<pre>
+Step 1: &quot;0-1&quot; (no characters read because there is no leading whitespace)
          ^
-Step 2: "0-1" (no characters read because there is neither a '-' nor '+')
+Step 2: &quot;0-1&quot; (no characters read because there is neither a &#39;-&#39; nor &#39;+&#39;)
          ^
-Step 3: "0-1" ("0" is read in; reading stops because the next character is a non-digit)
+Step 3: &quot;<u>0</u>-1&quot; (&quot;0&quot; is read in; reading stops because the next character is a non-digit)
           ^
-```
+</pre>
+</div>
 
-**Example 5:**
+<p><strong class="example">Example 5:</strong></p>
 
-**Input:** s = "words and 987"
+<div class="example-block">
+<p><strong>Input:</strong> <span class="example-io">s = &quot;words and 987&quot;</span></p>
 
-**Output:** 0
+<p><strong>Output:</strong> <span class="example-io">0</span></p>
 
-**Explanation:**
+<p><strong>Explanation:</strong></p>
 
-Reading stops at the first non-digit character 'w'.
+<p>Reading stops at the first non-digit character &#39;w&#39;.</p>
+</div>
 
-**Constraints:**
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-* `0 <= s.length <= 200`
-* `s` consists of English letters (lower-case and upper-case), digits (`0-9`), `' '`, `'+'`, `'-'`, and `'.'`.
+<ul>
+	<li><code>0 &lt;= s.length &lt;= 200</code></li>
+	<li><code>s</code> consists of English letters (lower-case and upper-case), digits (<code>0 - 9</code>), <code>&#39; &#39;</code>, <code>&#39;+&#39;</code>, <code>&#39;-&#39;</code>, and <code>&#39;.&#39;</code>.</li>
+</ul>
