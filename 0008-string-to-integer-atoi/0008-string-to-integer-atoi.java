@@ -1,42 +1,64 @@
+// class Solution {
+//     public int myAtoi(String s) {
+//         int res = 0;
+//         boolean neg = false;
+
+//         int idx = 0;
+//         int n = s.length();
+
+//         while(idx < n && s.charAt(idx) == ' ') idx++;
+//         if((idx + 1) < n && s.charAt(idx) == '-') {
+//             ++idx;
+//             neg = true;
+//         }
+
+//         for(int i = idx; i < n; i++) {
+//             int ch = s.charAt(i) - '0';
+
+//             if(ch >= 0 && ch <= 9) {
+//                 res = (res * 10) + ch;
+//             } else break;
+//         }
+
+//         return neg ? (-1 * res) : res;
+//     }
+// }
+
+
 class Solution {
-
     public int myAtoi(String s) {
-        int index = skipSpaces(s, 0);
+        long res = 0;
+        boolean neg = false;
 
-        if (index >= s.length()) return 0;
+        int idx = 0;
+        int n = s.length();
 
-        int sign = 1;
-        if (s.charAt(index) == '-') {
-            sign = -1;
-            index++;
-        } else if (s.charAt(index) == '+') {
-            index++;
+        while(idx < n && s.charAt(idx) == ' ') idx++;
+        if((idx + 1) < n && s.charAt(idx) == '-') {
+            ++idx;
+            neg = true;
         }
 
-        return convert(s, index, sign, 0);
-    }
+        else if((idx + 1) < n && s.charAt(idx) == '+') idx++;
 
-    private int skipSpaces(String s, int i) {
-        if (i >= s.length() || s.charAt(i) != ' ')
-            return i;
-        return skipSpaces(s, i + 1);
-    }
+        for(int i = idx; i < n; i++) {
+            int ch = s.charAt(i) - '0';
 
-    private int convert(String s, int i, int sign, long result) {
+            if(ch >= 0 && ch <= 9) {
+                res = (res * 10) + ch;
+            } else break;
 
-        if (i >= s.length() || !Character.isDigit(s.charAt(i)))
-            return (int)(sign * result);
+            if(res > Integer.MAX_VALUE) {
+                break;
+            }
+        }
 
-        int digit = s.charAt(i) - '0';
-        result = result * 10 + digit;
+        if(neg) res *= -1;
 
-        // Overflow handling
-        if (sign == 1 && result > Integer.MAX_VALUE)
-            return Integer.MAX_VALUE;
+        if(res > Integer.MAX_VALUE) return Integer.MAX_VALUE;
+        if(res < Integer.MIN_VALUE) return Integer.MIN_VALUE;
 
-        if (sign == -1 && -result < Integer.MIN_VALUE)
-            return Integer.MIN_VALUE;
+        return (int) res;
 
-        return convert(s, i + 1, sign, result);
     }
 }
