@@ -1,36 +1,25 @@
 class Solution {
     public int firstMissingPositive(int[] nums) {
-        int i = 0;
+        int n = nums.length;
 
-        while(i < nums.length) {
-            int correct = nums[i] - 1;
 
-            if(nums[i] > 0 && nums[i] <= nums.length && nums[i] != nums[correct]) {
-                int temp = nums[i];
-                nums[i] = nums[correct];
-                nums[correct] = temp;
-            } else i++;
+        for(int i = 0; i < n; i++) {
+            while(nums[i] > 0 && nums[i] <= n && nums[i] != nums[nums[i] - 1])
+            swap(nums, nums[i] - 1, i);
         }
 
-        for(int j = 0; j < nums.length; j++) {
-            if(nums[j] != j+1) return j + 1;
+        for(int i = 0; i < n; i++) {
+            if(nums[i] != i+1) return i+1;
         }
 
-        return nums.length + 1;
+        return n+1;
     }
+
+    private void swap(int[] nums, int i, int j) {
+        int temp = nums[i];
+        nums[i] = nums[j];
+        nums[j] = temp;
+
+        return;
+    } 
 }
-
-// class Solution {
-//     public int firstMissingPositive(int[] nums) {
-//         Set<Integer> set = new HashSet<>();
-        
-//         for(int num : nums) set.add(num);
-
-//         for(int i = 1; i <= nums.length; i++)
-//         {
-//             if(!set.contains(i)) return i;
-//         }
-        
-//         return nums.length + 1;
-//     }
-// }
