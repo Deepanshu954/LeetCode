@@ -1,40 +1,43 @@
-# 151. Reverse Words in a String
+<h2><a href="https://leetcode.com/problems/reverse-words-in-a-string">151. Reverse Words in a String</a></h2><h3>Medium</h3><hr><p>Given an input string <code>s</code>, reverse the order of the <strong>words</strong>.</p>
 
-Given an input string `s`, reverse the order of the **words**.
+<p>A <strong>word</strong> is defined as a sequence of non-space characters. The <strong>words</strong> in <code>s</code> will be separated by at least one space.</p>
 
-A **word** is defined as a sequence of non-space characters. The **words** in `s` will be separated by at least one space.
+<p>Return <em>a string of the words in reverse order concatenated by a single space.</em></p>
 
-Return *a string of the words in reverse order concatenated by a single space.*
+<p><b>Note</b> that <code>s</code> may contain leading or trailing spaces or multiple spaces between two words. The returned string should only have a single space separating the words. Do not include any extra spaces.</p>
 
-**Note** that `s` may contain leading or trailing spaces or multiple spaces between two words. The returned string should only have a single space separating the words. Do not include any extra spaces.
+<p>&nbsp;</p>
+<p><strong class="example">Example 1:</strong></p>
 
-**Example 1:**
+<pre>
+<strong>Input:</strong> s = &quot;the sky is blue&quot;
+<strong>Output:</strong> &quot;blue is sky the&quot;
+</pre>
 
-```
-Input: s = "the sky is blue"
-Output: "blue is sky the"
-```
+<p><strong class="example">Example 2:</strong></p>
 
-**Example 2:**
+<pre>
+<strong>Input:</strong> s = &quot;  hello world  &quot;
+<strong>Output:</strong> &quot;world hello&quot;
+<strong>Explanation:</strong> Your reversed string should not contain leading or trailing spaces.
+</pre>
 
-```
-Input: s = "  hello world  "
-Output: "world hello"
-Explanation: Your reversed string should not contain leading or trailing spaces.
-```
+<p><strong class="example">Example 3:</strong></p>
 
-**Example 3:**
+<pre>
+<strong>Input:</strong> s = &quot;a good   example&quot;
+<strong>Output:</strong> &quot;example good a&quot;
+<strong>Explanation:</strong> You need to reduce multiple spaces between two words to a single space in the reversed string.
+</pre>
 
-```
-Input: s = "a good   example"
-Output: "example good a"
-Explanation: You need to reduce multiple spaces between two words to a single space in the reversed string.
-```
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-**Constraints:**
+<ul>
+	<li><code>1 &lt;= s.length &lt;= 10<sup>4</sup></code></li>
+	<li><code>s</code> contains English letters (upper-case and lower-case), digits, and spaces <code>&#39; &#39;</code>.</li>
+	<li>There is <strong>at least one</strong> word in <code>s</code>.</li>
+</ul>
 
-* `1 <= s.length <= 104`
-* `s` contains English letters (upper-case and lower-case), digits, and spaces `' '`.
-* There is **at least one** word in `s`.
-
-**Follow-up:**If the string data type is mutable in your language, can you solve it **in-place** with `O(1)` extra space?
+<p>&nbsp;</p>
+<p><b data-stringify-type="bold">Follow-up:&nbsp;</b>If the string data type is mutable in your language, can&nbsp;you solve it&nbsp;<b data-stringify-type="bold">in-place</b>&nbsp;with&nbsp;<code data-stringify-type="code">O(1)</code>&nbsp;extra space?</p>
