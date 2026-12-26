@@ -799,6 +799,7 @@ This repository contains my solutions to LeetCode problems. The history is fully
 | [0014-longest-common-prefix](https://github.com/Deepanshu954/LeetCode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/Deepanshu954/LeetCode/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/Deepanshu954/LeetCode/tree/main/0018-4sum/) | Medium |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Deepanshu954/LeetCode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0037-sudoku-solver](https://github.com/Deepanshu954/LeetCode/tree/main/0037-sudoku-solver/) | Hard |
 | [0041-first-missing-positive](https://github.com/Deepanshu954/LeetCode/tree/main/0041-first-missing-positive/) | Hard |
 | [0049-group-anagrams](https://github.com/Deepanshu954/LeetCode/tree/main/0049-group-anagrams/) | Medium |
@@ -968,6 +969,7 @@ This repository contains my solutions to LeetCode problems. The history is fully
 | ------- | ------- |
 | [0015-3sum](https://github.com/Deepanshu954/LeetCode/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/Deepanshu954/LeetCode/tree/main/0018-4sum/) | Medium |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Deepanshu954/LeetCode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Deepanshu954/LeetCode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0151-reverse-words-in-a-string](https://github.com/Deepanshu954/LeetCode/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0283-move-zeroes](https://github.com/Deepanshu954/LeetCode/tree/main/0283-move-zeroes/) | Easy |
