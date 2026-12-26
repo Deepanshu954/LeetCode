@@ -857,6 +857,7 @@ This repository contains my solutions to LeetCode problems. The history is fully
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Deepanshu954/LeetCode/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1695-maximum-erasure-value](https://github.com/Deepanshu954/LeetCode/tree/main/1695-maximum-erasure-value/) | Medium |
 | [1872-stone-game-viii](https://github.com/Deepanshu954/LeetCode/tree/main/1872-stone-game-viii/) | Hard |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/Deepanshu954/LeetCode/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Deepanshu954/LeetCode/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2029-stone-game-ix](https://github.com/Deepanshu954/LeetCode/tree/main/2029-stone-game-ix/) | Medium |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Deepanshu954/LeetCode/tree/main/2035-partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard |
@@ -983,6 +984,7 @@ This repository contains my solutions to LeetCode problems. The history is fully
 | [0922-sort-array-by-parity-ii](https://github.com/Deepanshu954/LeetCode/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [0925-long-pressed-name](https://github.com/Deepanshu954/LeetCode/tree/main/0925-long-pressed-name/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Deepanshu954/LeetCode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/Deepanshu954/LeetCode/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Deepanshu954/LeetCode/tree/main/2035-partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Deepanshu954/LeetCode/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Deepanshu954/LeetCode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
@@ -1011,6 +1013,7 @@ This repository contains my solutions to LeetCode problems. The history is fully
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Deepanshu954/LeetCode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Deepanshu954/LeetCode/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Deepanshu954/LeetCode/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/Deepanshu954/LeetCode/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Deepanshu954/LeetCode/tree/main/2035-partition-array-into-two-arrays-to-minimize-sum-difference/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Deepanshu954/LeetCode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2141-maximum-running-time-of-n-computers](https://github.com/Deepanshu954/LeetCode/tree/main/2141-maximum-running-time-of-n-computers/) | Hard |
@@ -1150,6 +1153,7 @@ This repository contains my solutions to LeetCode problems. The history is fully
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Deepanshu954/LeetCode/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Deepanshu954/LeetCode/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1802-maximum-value-at-a-given-index-in-a-bounded-array](https://github.com/Deepanshu954/LeetCode/tree/main/1802-maximum-value-at-a-given-index-in-a-bounded-array/) | Medium |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/Deepanshu954/LeetCode/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 | [1881-maximum-value-after-insertion](https://github.com/Deepanshu954/LeetCode/tree/main/1881-maximum-value-after-insertion/) | Medium |
 | [1927-sum-game](https://github.com/Deepanshu954/LeetCode/tree/main/1927-sum-game/) | Medium |
 | [2029-stone-game-ix](https://github.com/Deepanshu954/LeetCode/tree/main/2029-stone-game-ix/) | Medium |
