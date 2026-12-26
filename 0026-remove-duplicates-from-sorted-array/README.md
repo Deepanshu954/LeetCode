@@ -1,49 +1,56 @@
-# 26. Remove Duplicates from Sorted Array
+<h2><a href="https://leetcode.com/problems/remove-duplicates-from-sorted-array/">26. Remove Duplicates from Sorted Array</a></h2><h3>Easy</h3><hr><p>You are given an integer array <code>nums</code> sorted in <strong>non-decreasing order</strong>. Let <code>k</code> be the number of distinct elements in <code>nums</code>.</p>
 
-Given an integer array `nums` sorted in **non-decreasing order**, remove the duplicates [**in-place**](https://en.wikipedia.org/wiki/In-place_algorithm) such that each unique element appears only **once**. The **relative order** of the elements should be kept the **same**.
+<p>Your task is to:</p>
 
-Consider the number of *unique elements* in `nums` to be `k​​​​​​​`​​​​​​​. After removing duplicates, return the number of unique elements `k`.
+<ul>
+	<li>Modify <code>nums</code> <a href="https://en.wikipedia.org/wiki/In-place_algorithm" target="_blank"><strong>in-place</strong></a> so that its first <code>k</code> elements contain each distinct value exactly once, in sorted order.</li>
+	<li>Return <code>k</code>.</li>
+</ul>
 
-The first `k` elements of `nums` should contain the unique numbers in **sorted order**. The remaining elements beyond index `k - 1` can be ignored.
+<p>Only the first <code>k</code> elements of <code>nums</code> are checked. The remaining elements can have any value, and you do not need to change the length of the array.</p>
 
-**Custom Judge:**
+<p><strong>Custom Judge:</strong></p>
 
-The judge will test your solution with the following code:
+<p>The judge will test your solution with the following code:</p>
 
-```
+<pre>
 int[] nums = [...]; // Input array
 int[] expectedNums = [...]; // The expected answer with correct length
 
 int k = removeDuplicates(nums); // Calls your implementation
 
 assert k == expectedNums.length;
-for (int i = 0; i < k; i++) {
+for (int i = 0; i &lt; k; i++) {
     assert nums[i] == expectedNums[i];
 }
-```
+</pre>
 
-If all assertions pass, then your solution will be **accepted**.
+<p>If all assertions pass, then your solution will be <strong>accepted</strong>.</p>
 
-**Example 1:**
+<p>&nbsp;</p>
+<p><strong class="example">Example 1:</strong></p>
 
-```
-Input: nums = [1,1,2]
-Output: 2, nums = [1,2,_]
-Explanation: Your function should return k = 2, with the first two elements of nums being 1 and 2 respectively.
+<pre>
+<strong>Input:</strong> nums = [1,1,2]
+<strong>Output:</strong> 2, nums = [1,2,_]
+<strong>Explanation:</strong> Your function should return k = 2, with the first two elements of nums being 1 and 2 respectively.
 It does not matter what you leave beyond the returned k (hence they are underscores).
-```
+</pre>
 
-**Example 2:**
+<p><strong class="example">Example 2:</strong></p>
 
-```
-Input: nums = [0,0,1,1,1,2,2,3,3,4]
-Output: 5, nums = [0,1,2,3,4,_,_,_,_,_]
-Explanation: Your function should return k = 5, with the first five elements of nums being 0, 1, 2, 3, and 4 respectively.
+<pre>
+<strong>Input:</strong> nums = [0,0,1,1,1,2,2,3,3,4]
+<strong>Output:</strong> 5, nums = [0,1,2,3,4,_,_,_,_,_]
+<strong>Explanation:</strong> Your function should return k = 5, with the first five elements of nums being 0, 1, 2, 3, and 4 respectively.
 It does not matter what you leave beyond the returned k (hence they are underscores).
-```
+</pre>
 
-**Constraints:**
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
 
-* `1 <= nums.length <= 3 * 104`
-* `-100 <= nums[i] <= 100`
-* `nums` is sorted in **non-decreasing** order.
+<ul>
+	<li><code>1 &lt;= nums.length &lt;= 3 * 10<sup>4</sup></code></li>
+	<li><code>-100 &lt;= nums[i] &lt;= 100</code></li>
+	<li><code>nums</code> is sorted in <strong>non-decreasing</strong> order.</li>
+</ul>
