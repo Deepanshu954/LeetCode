@@ -1,16 +1,27 @@
 class Solution {
     public void sortColors(int[] nums) {
-        int cnt0 = 0, cnt1 = 0, cnt2 = 0;
+        int left = 0;
+        int idx = 0;
+        int right = nums.length - 1;
 
-        for(int num : nums) {
-            if(num == 0) cnt0++;
-            else if(num == 1) cnt1++;
-            else cnt2++;
+        while(idx <= right) {
+            if(nums[idx] == 0) {
+                swap(nums, left, idx);
+                left++;
+                idx++;
+            } else if(nums[idx] == 1) {
+                idx++;
+            } else {
+                swap(nums, right, idx);
+                right--;
+            }
         }
 
-        int idx = 0;
-        while(cnt0-->0) nums[idx++] = 0;
-        while(cnt1-->0) nums[idx++] = 1;
-        while(cnt2-->0) nums[idx++] = 2;
+    }
+
+    private void swap(int[] nums, int i, int j) {
+        int temp = nums[i];
+        nums[i] = nums[j];
+        nums[j] = temp;
     }
 }
