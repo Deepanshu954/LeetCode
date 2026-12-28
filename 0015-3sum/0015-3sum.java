@@ -40,9 +40,11 @@ class Solution {
         int n = nums.length;
         Arrays.sort(nums);
 
-        Set<List<Integer>> res = new HashSet<>();
+        List<List<Integer>> res = new ArrayList<>();
 
         for(int i = 0; i < n-2; i++) {
+            if(i > 0 && nums[i] == nums[i-1]) continue;
+
             int left = i+1;
             int right = n-1;
 
@@ -53,6 +55,9 @@ class Solution {
                     res.add(Arrays.asList(nums[i], nums[left], nums[right]));
                     left++;
                     right--;
+
+                    while(left < right && nums[left] == nums[left-1]) left++;
+
                 } else if(sum < 0) {
                     left++;
                 } else {
@@ -61,6 +66,6 @@ class Solution {
             }
         }
 
-        return new ArrayList<>(res);
+        return res;
     }
 }
