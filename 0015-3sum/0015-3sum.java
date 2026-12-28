@@ -36,6 +36,7 @@
 
 class Solution {
     public List<List<Integer>> threeSum(int[] nums) {
+
         int n = nums.length;
         Arrays.sort(nums);
 
@@ -47,18 +48,24 @@ class Solution {
 
             while(left < right) {
                 int sum = nums[i] + nums[left] + nums[right];
+
                 if(sum == 0) {
                     res.add(Arrays.asList(nums[i], nums[left], nums[right]));
                     left++;
                     right--;
-                } else if(sum > 0) {
-                    right--;
-                } else {
+                } else if(sum < 0) {
                     left++;
+                } else {
+                    right--;
                 }
             }
         }
 
-        return new ArrayList<>(res);
+            return new ArrayList<>(res);
+
+
+
+
+
     }
 }
