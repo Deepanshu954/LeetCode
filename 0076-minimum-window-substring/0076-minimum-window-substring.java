@@ -1,36 +1,42 @@
 class Solution {
     public String minWindow(String s, String t) {
-        if (s.length() < t.length()) return "";
+        if(s.length() < t.length()) return "";
+        if(s.equals(t)) return s;
 
-        int[] freq = new int[128]; // ASCII support
-        for (char c : t.toCharArray()) freq[c]++;
+        int[] freq = new int[60];
 
-        int left = 0, right = 0, required = t.length();
-        int minLen = Integer.MAX_VALUE, start = 0;
-
-        while (right < s.length()) {
-            // Expand window
-            char c = s.charAt(right);
-            if (freq[c] > 0) required--;
-            freq[c]--;
-            right++;
-
-            // When all required characters are covered
-            while (required == 0) {
-                // update result
-                if (right - left < minLen) {
-                    minLen = right - left;
-                    start = left;
-                }
-
-                // Shrink window from left
-                char lc = s.charAt(left);
-                freq[lc]++;
-                if (freq[lc] > 0) required++;
-                left++;
-            }
+        for(int i = 0; i < t.length(); i++) {
+            freq[t.charAt(i) - 'A']++;
         }
 
-        return minLen == Integer.MAX_VALUE ? "" : s.substring(start, start + minLen);
+        String res = "";
+        int minLen = (int)1e5;
+
+        int left = 0;
+        for(int right = 0; right < s.length(); right++) {
+            freq[s.charAt(right) - 'A']--;
+
+            if(!check(freq)) continue;
+
+            while(check(freq)) {
+                if(right - left + 1 < minLen) {
+                    minLen = right - left + 1;
+                    res = s.substring(left, right+1);
+                }
+
+                freq[s.charAt(left++) - 'A']++;
+            }
+
+        }
+
+        return res;
+    }
+
+    private boolean check(int[] nums) {
+        for(int num : nums) {
+            if(num > 0) return false;
+        }
+
+        return true;
     }
 }
