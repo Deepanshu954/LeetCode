@@ -43,6 +43,7 @@ class Solution {
         List<List<Integer>> res = new ArrayList<>();
 
         for(int i = 0; i < n-2; i++) {
+            if(nums[i] > 0) continue;
             if(i > 0 && nums[i] == nums[i-1]) continue;
 
             int left = i+1;
