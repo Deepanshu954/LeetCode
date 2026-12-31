@@ -2,27 +2,11 @@ class Solution {
     public int missingNumber(int[] nums) {
         int n = nums.length;
 
-        int idx = 0;
+        int exp = n * (n+1) / 2;
+        int sum = 0;
 
-        while(idx < n) {
-            if(nums[idx] >= n) {
-                idx++;
-                continue;
-            }
-            if(nums[idx] == nums[nums[idx]]) {
-                idx++;
-                continue;
-            }
+        for(int num : nums) sum += num;
 
-            int temp = nums[idx];
-            nums[idx] = nums[temp];
-            nums[temp] = temp;
-        }
-
-        for(int i = 0; i < n; i++) {
-            if(nums[i] != i) return i;
-        }
-
-        return n;
+        return  exp - sum;
     }
 }
