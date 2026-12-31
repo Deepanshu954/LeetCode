@@ -806,6 +806,7 @@ This repository contains my solutions to LeetCode problems. The history is fully
 | [0041-first-missing-positive](https://github.com/Deepanshu954/LeetCode/tree/main/0041-first-missing-positive/) | Hard |
 | [0049-group-anagrams](https://github.com/Deepanshu954/LeetCode/tree/main/0049-group-anagrams/) | Medium |
 | [0053-maximum-subarray](https://github.com/Deepanshu954/LeetCode/tree/main/0053-maximum-subarray/) | Medium |
+| [0054-spiral-matrix](https://github.com/Deepanshu954/LeetCode/tree/main/0054-spiral-matrix/) | Medium |
 | [0055-jump-game](https://github.com/Deepanshu954/LeetCode/tree/main/0055-jump-game/) | Medium |
 | [0056-merge-intervals](https://github.com/Deepanshu954/LeetCode/tree/main/0056-merge-intervals/) | Medium |
 | [0075-sort-colors](https://github.com/Deepanshu954/LeetCode/tree/main/0075-sort-colors/) | Medium |
@@ -1051,6 +1052,7 @@ This repository contains my solutions to LeetCode problems. The history is fully
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0054-spiral-matrix](https://github.com/Deepanshu954/LeetCode/tree/main/0054-spiral-matrix/) | Medium |
 | [0258-add-digits](https://github.com/Deepanshu954/LeetCode/tree/main/0258-add-digits/) | Easy |
 | [0566-reshape-the-matrix](https://github.com/Deepanshu954/LeetCode/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0844-backspace-string-compare](https://github.com/Deepanshu954/LeetCode/tree/main/0844-backspace-string-compare/) | Easy |
@@ -1151,6 +1153,7 @@ This repository contains my solutions to LeetCode problems. The history is fully
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0037-sudoku-solver](https://github.com/Deepanshu954/LeetCode/tree/main/0037-sudoku-solver/) | Hard |
+| [0054-spiral-matrix](https://github.com/Deepanshu954/LeetCode/tree/main/0054-spiral-matrix/) | Medium |
 | [0079-word-search](https://github.com/Deepanshu954/LeetCode/tree/main/0079-word-search/) | Medium |
 | [0542-01-matrix](https://github.com/Deepanshu954/LeetCode/tree/main/0542-01-matrix/) | Medium |
 | [0566-reshape-the-matrix](https://github.com/Deepanshu954/LeetCode/tree/main/0566-reshape-the-matrix/) | Easy |
