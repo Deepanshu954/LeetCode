@@ -3,25 +3,34 @@ class Solution {
         int left = 0;
         int right = s.length() - 1;
 
-        while (left < right) {
+        while(left < right) {
             char l = s.charAt(left);
             char r = s.charAt(right);
 
-            if (!Character.isLetterOrDigit(l)) {
+            if(l >= 'a' && l <= 'z') {}
+            else if(l >= 'A' && l <= 'Z') {
+                l = (char)(l - 'A' + 'a');
+            } else if(l >= '0' && l <= '9') {}
+            else {
                 left++;
-            } else if (!Character.isLetterOrDigit(r)) {
-                right--;
-            } else {
-                if (l != r) {
-                    if (Character.isLetter(l) && Character.isLetter(r) && (l ^ 32) == r) {
-                    } else {
-                        return false;
-                    }
-                }
-                left++;
-                right--;
+                continue;
             }
+
+            if(r >= 'a' && r <= 'z') {}
+            else if(r >= 'A' && r <= 'Z') {
+                r = (char)(r - 'A' + 'a');
+            } else if(r >= '0' && r <= '9') {}
+            else {
+                right--;
+                continue;
+            }
+
+            if(l != r) return false;
+            
+            left++;
+            right--;
         }
+
         return true;
     }
 }
