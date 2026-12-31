@@ -18,7 +18,7 @@ class Solution {
             min = min * num;
             if(min > num) min = num;
 
-            res = Math.max(max, res);
+            if(res < max) res = max;
         }
 
         return res;
